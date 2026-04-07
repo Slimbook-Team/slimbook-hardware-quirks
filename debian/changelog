@@ -1,3 +1,9 @@
+slimbook-hardware-quirks (26.0~alpha0) resolute; urgency=medium
+
+  * 26.04 release
+
+ -- Slimbook <dev@slimbook.es>  Tue, 07 Apr 2026 23:26:15 +0200
+
 slimbook-hardware-quirks (1.2.0.2) noble; urgency=medium
 
   * Fixed (again) post script bug
